@@ -45,6 +45,11 @@
   "addressLocality": "시흥시",
   "streetAddress": "승지로 54, 202호 (한일프라자)"
  },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": 37.3687342,
+  "longitude": 126.8103555
+ },
  "openingHoursSpecification": [
   {
    "@type": "OpeningHoursSpecification",
@@ -282,7 +287,7 @@ a{color:#E34802;text-decoration:none}a:hover{color:#FF6A2B}
 <script>
 (function(){
   var CID = "wudu005o6g", params = ["ncpKeyId","ncpClientId"], pi = 0, done = false;
-  var st = {name:"시흥능곡점", lat:37.3692, lng:126.8102};
+  var st = {name:"시흥능곡점", lat:37.3687342, lng:126.8103555};
   function msg(t){var el=document.getElementById("ym-map");if(el)el.innerHTML='<div style="display:flex;align-items:center;justify-content:center;height:100%;padding:24px"><div style="text-align:center;font-size:14px;color:#7a6a52;line-height:1.6">'+t+'</div></div>';}
   window.navermap_authFailure = function(){ if(!done){ pi++; loadSDK(); } };
   function loadSDK(){
